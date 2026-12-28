@@ -20,16 +20,25 @@ Once it was running:
 - runs smoothly, close to 60 fps
 - the game data lives in the app's own folder, so the game doesn't need access to your storage, doesn't read your phone's ID anymore and doesn't ask for any permission
 - the game data is packed inside the APK, so there's nothing to download separately
+- works with Bluetooth and USB controllers, with analog movement and Xbox, PlayStation or Nintendo buttons
+- the store works without real money: the coin and skill point packs are free if you want them, otherwise you play with the original economy
+- the minimap and the big map work properly on wide screens
 
 [![Gotham rooftop](screenshots/gotham-rooftop.png)](screenshots/gotham-rooftop.png)
 
 ## Install
 
-1. Download the APK from **Releases**
+1. Download **DarkKnightRises.apk** from **Releases**
 2. Install it
 3. Open it. The first launch takes a few seconds to unpack the game, after that it starts right away
 
 No PC, no extra downloads, no account.
+
+**Updating?** If you already have an older version, download the small **DarkKnightRises-update.apk** and install it over the old one. Don't uninstall the game first, or you will lose your progress.
+
+## Settings
+
+Long-press the game icon and choose **Settings**: full screen or 16:9, field of view, anti-aliasing, resolution, 60 or 30 fps, controller buttons, and a button to set coins and skill points back to zero.
 
 ## Requirements
 
